@@ -89,13 +89,7 @@ POSTGRES_DB=resolve
 
 > `DaVinci` is the default password in Blackmagic's documentation. You can change it, but you'll need to re-enter it on each workstation.
 
-### 3. Create data folders
-
-```bash
-mkdir -p data backups
-```
-
-### 4. Start the server
+### 3. Start the server
 
 ```bash
 docker compose up -d
@@ -109,7 +103,7 @@ docker ps | grep davinci
 
 You should see `davinci-postgres` and `davinci-pgbackup`.
 
-### 5. Connect from DaVinci Resolve
+### 4. Connect from DaVinci Resolve
 
 On each workstation, open DaVinci Resolve:
 

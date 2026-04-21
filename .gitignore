@@ -1,4 +1,6 @@
-data/
-backups/
+data/*
+!data/.gitkeep
+backups/*
+!backups/.gitkeep
 .env
 CLAUDE.md
